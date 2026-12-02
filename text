@@ -1,0 +1,14 @@
+let users = [
+    { name: "Ali", age: 22 },
+    { name: "Ahmed", age: 25 },
+    { name: "Sara", age: 21 }
+];
+
+let names=users.map(asad=>asad.name);
+console.log(names);
+
+
+task4 ky name sy parameter lneay 3 name price aur categories function bnaun get search
+ ky name sy jismein yeh parameter hon category knsi hai jis category hon if agr all aya 
+ toh sb shows hon name sy search honjo matych krhy hain woh hon aur woh bhi price enter 
+ honi chahiye uppr lower donon aye answer yeh return array of products output dy gha
