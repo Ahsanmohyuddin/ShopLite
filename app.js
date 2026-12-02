@@ -66,62 +66,12 @@ const PRODUCTS = [
     id: 8,
     title: "Desk Lamp",
     price: 3500,
-    category: "home",
+    category: "0",
     rating: 2,
     stock: 9,
     discount: null,
   },
 ];
 
-const categories = [...new Set(PRODUCTS.map((items) => items.category))];
-
-function getProducts() {
-  return new Promise((resolve, reject) => {
-    setTimeout(() => {
-      if (PRODUCTS.length > 0) {
-        resolve("Inventory Available");
-      } else {
-        reject("Zero Inventory");
-      }
-      // decide: resolve or reject
-    }, 2000);
-  });
-}
-
-getProducts()
-  .then((result) => {
-    console.log(result);
-  })
-  .catch((error) => {
-    console.log(error);
-  });
-
-function getcategories() {
-  return new Promise((resolve, reject) => {
-    setTimeout(() => {
-      if (categories.length > 0) {
-        resolve(categories);
-      } else {
-        reject("Cant Get Categories");
-      }
-    }, 3000);
-  });
-}
-
-getcategories()
-  .then((result) => {
-    console.log(result);
-  })
-  .catch((error) => {
-    console.log(error);
-  });
-
-async function main() {
-  try {
-    let result = await Promise.all([getProducts(), getcategories()]);
-    console.log(result);
-  } catch (error) {
-    console.log(error);
-  }
-}
-main();
+let finalprice = PRODUCTS.map((product) => product.price);
+console.log(finalprice);
