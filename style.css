@@ -7,11 +7,11 @@
 
   max-height: 1080px;
 }
-body{
-    max-width: 1440px;
-    padding: 0 30px;
-    margin-right: auto;
-    margin-left: auto;
+body {
+  max-width: 1440px;
+  padding: 0 30px;
+  margin-right: auto;
+  margin-left: auto;
 }
 .Heading {
   color: white;
@@ -31,8 +31,6 @@ body{
   gap: 10px;
 }
 
-.nav a {
-}
 .nav img {
   width: 35px;
   height: 35px;
@@ -90,8 +88,6 @@ body{
   width: 50px;
   margin-left: 10px;
 }
-.search {
-}
 
 .search input[type="text"] {
   background-color: rgb(245, 241, 236);
@@ -135,10 +131,6 @@ body{
   margin-bottom: 30px;
   padding: 23px;
   border-radius: 10px;
-}
-
-#cards h3,
-p {
 }
 
 #cards img {
