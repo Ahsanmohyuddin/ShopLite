@@ -73,9 +73,9 @@ import { PRODUCTS } from "./data.js";
 function getsearch(name = "", price = 0, cate = "") {
   return PRODUCTS.filter(
     (val) =>
-      val.title.includes(name) ||
-      (val.category.toLowerCase() === cate.toLowerCase() && val.price >= price),
+      val.title.toLowerCase().includes(name.toLowerCase()) &&
+      (cate === "" || val.category.toLowerCase() === cate.toLowerCase()) &&
+      val.price >= price,
   );
 }
-
-console.log(getsearch("US", 400, ""));
+console.log(getsearch("DESK"));
