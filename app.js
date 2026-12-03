@@ -70,19 +70,16 @@ import { PRODUCTS } from "./data.js";
 // });
 // console.log(discountprice);
 
-let min = PRODUCTS.filter(
-  (val) => val.category && val.id && val.title && val.price <= 3000,
-).map(({ id, title, category, price }) => ({ id, title, category, price }));
-
-let max = PRODUCTS.filter(
-  (val) => val.category && val.id && val.title && val.price >= 3000,
-).map(({ id, title, category, price }) => ({ id, title, category, price }));
-
-function getsearch(price) {
-  if (price <= 3000) {
-    console.log(min);
-  } else {
-    console.log(max);
-  }
+function getsearch(name, price, cate) {
+  let min = PRODUCTS.filter(
+    (val) =>
+      (val.category &&
+        val.id &&
+        val.title &&
+        val.title.includes(name) &&
+        (cate === "all" || val.category === cate)) ||
+      val.price >= price,
+  ).map(({ id, title, category, price }) => ({ id, title, category, price }));
+  return min;
 }
-getsearch(3000);
+console.log(getsearch("5", 500, "Notebook Pack"));
