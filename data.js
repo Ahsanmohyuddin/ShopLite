@@ -66,7 +66,7 @@ export const PRODUCTS = [
     id: 8,
     title: "Desk Lamp",
     price: 3500,
-    category: "0",
+    category: "jeans",
     rating: 2,
     stock: 9,
     discount: null,
