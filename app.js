@@ -70,16 +70,12 @@ import { PRODUCTS } from "./data.js";
 // });
 // console.log(discountprice);
 
-function getsearch(name, price, cate) {
-  let min = PRODUCTS.filter(
+function getsearch(name = "", price = 0, cate = "") {
+  return PRODUCTS.filter(
     (val) =>
-      (val.category &&
-        val.id &&
-        val.title &&
-        val.title.includes(name) &&
-        (cate === "all" || val.category === cate)) ||
-      val.price >= price,
-  ).map(({ id, title, category, price }) => ({ id, title, category, price }));
-  return min;
+      val.title.includes(name) ||
+      (val.category.toLowerCase() === cate.toLowerCase() && val.price >= price),
+  );
 }
-console.log(getsearch("5", 500, "Notebook Pack"));
+
+console.log(getsearch("US", 400, ""));

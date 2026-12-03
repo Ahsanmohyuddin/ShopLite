@@ -56,7 +56,7 @@ export const PRODUCTS = [
   {
     id: 7,
     title: "USB-C Charger",
-    price: 2800,
+    price: 200,
     category: "electronics",
     rating: 4,
     stock: 0,
@@ -65,7 +65,7 @@ export const PRODUCTS = [
   {
     id: 8,
     title: "Desk Lamp",
-    price: 3500,
+    price: 200,
     category: "jeans",
     rating: 2,
     stock: 9,
