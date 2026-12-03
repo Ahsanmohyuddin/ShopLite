@@ -13,7 +13,7 @@ export const PRODUCTS = [
     title: "Mechanical Keyboard",
     price: 6500,
     category: "electronics",
-    rating: 5,
+    rating: -5,
     stock: 5,
     discount: 10,
   },
